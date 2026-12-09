@@ -47,6 +47,7 @@ setup(
             "pythonnet>=3.0.0; platform_system == 'Windows'",  # Python.NET for .NET API access
             "comtypes>=1.2.0; platform_system == 'Windows'",  # COM interop for FluentControl events/commands
         ],
+        "mcp": ["mcp>=1.2,<2"],
         "dev": [
             "pytest>=7.0.0",
             "pytest-asyncio>=0.21.0",
@@ -56,6 +57,7 @@ setup(
             "mypy>=1.0.0",
         ],
     },
+    entry_points={"console_scripts": ["pyfluent-mcp=pyfluent.mcp_server:main"]},
     include_package_data=True,
     zip_safe=False,
 )

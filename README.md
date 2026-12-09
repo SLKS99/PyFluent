@@ -5,6 +5,8 @@
 
 **PyFluent** is a Python library for controlling Tecan Fluent liquid handling robots. It provides a clean, Pythonic interface to control Tecan Fluent systems through the Tecan VisionX .NET API, with full PyLabRobot compatibility.
 
+Developed by Dr. Sheryl Sanchez at the University of Tennessee, Knoxville, with support from Tecan.
+
 ## Features
 
 -  **Direct .NET API Integration** - Uses Tecan's native VisionX .NET API (Tecan.VisionX.API.V2)
@@ -156,6 +158,10 @@ operations = [
 wl = convert_operations_to_worklist(operations, name="MyProtocol")
 wl.save("my_protocol.gwl")  # Save as Tecan GWL format
 ```
+
+## MCP server
+
+On the Windows computer running FluentControl, use Python 3.10 or newer and install from this checkout with `python -m pip install -e ".[visionx,mcp]"`. Start the local stdio server with `pyfluent-mcp`. The [MCP server guide](docs/MCP_AGENT_SERVER.md) includes client configuration and the tool list.
 
 ## Documentation
 
