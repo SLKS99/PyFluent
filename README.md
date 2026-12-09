@@ -290,11 +290,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 MIT License - see [LICENSE](LICENSE) file for details.
 
-## Acknowledgments
-
-- Built on top of [PyLabRobot](https://github.com/pylabrobot/pylabrobot)
-- Uses Tecan's VisionX .NET API (Tecan.VisionX.API.V2) - same as the C# SiLA2 server
-
 ##  Support
 
 - **GitHub Issues**: [Report bugs or request features](https://github.com/SLKS99/PyFluent/issues)
